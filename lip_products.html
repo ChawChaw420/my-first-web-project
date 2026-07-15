@@ -1,0 +1,365 @@
+<style>
+    @keyframes myani{
+        from{
+            transform: scale(1);
+            color: palevioletred;
+        }
+        to{
+            transform: scale(1.3);
+            color: rgb(247, 18, 95);
+        }
+    }
+
+    body{
+        background: linear-gradient(67deg, #f9ac86, #f2dbe8, #eb939f);
+        background-size: cover;
+    }
+
+    .card{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+    h1{
+        font-size: 24px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: rgb(231, 63, 91);
+        font-weight: bold;
+
+        text-shadow: 3px 3px 3px rgb(64, 64, 244);
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        /* background-color:steelblue ; */
+
+        /* margin-top: 20px; */
+        padding: 5px 20px;
+        position: relative;
+    }
+
+
+    h1::before, h1::after{
+        content: '';
+        width: 25px;
+        height: 25px;
+
+        position: absolute;
+    }
+
+
+    h1::before{
+        border-left: 5px solid orangered;
+        border-bottom: 5px solid orangered;
+
+        left: 40%;
+        bottom: 0;
+    }
+
+
+    h1::after{
+        border-right: 5px solid orangered;
+        border-top: 5px solid orangered;
+
+        right: 40%;
+        top: 0;
+    }
+
+    .lip_products{
+        width:100%;
+        
+        flex-wrap: wrap;
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        margin: 30px 20px;
+    }
+
+    .lips{
+        width: 15%;
+        /* height: 25%; */
+
+        background: #ffffff;
+        /* background-color: blue; */
+
+        margin: 16px;
+
+        box-sizing: border-box;
+        /* border: 5px solid rgb(217, 105, 105); */
+        border-radius: 30px;
+
+        /* float:  center; */
+        text-align: center;
+        
+        padding: 8px;
+        box-shadow: 0 10px 15px orangered;
+        transition: all .4s ease;
+        
+    }
+
+    .lips:hover{
+        box-shadow: 0 10px 15px gray, 0 10px 15px rgb(217, 105, 105);
+        border: 5px solid rgb(217, 105, 105);
+        transform: translate(0, 12px);
+    }
+
+    img{
+        width: 70%;
+        height: 200px;
+
+        display: flex;
+        justify-content: center;
+        text-align: center;
+
+        margin: 0 auto;
+        display: block;
+    }
+
+    p{
+        font-size: 12px;
+        font-weight: bold;
+        text-transform: lowercase;
+        text-align: center;
+        color: gray;
+        
+        font-family: 'Times New Roman', Times, serif;
+        
+        margin-bottom: auto;
+        /* padding-top: 5px; */
+
+    }
+
+    h3{
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        color: palevioletred;
+        margin: 0;
+        padding: 0;
+
+        animation-name: myani;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+
+        /* transform-origin:bottom; */
+    }
+
+    button{
+        width: 100%;
+
+        font-size: 16px;
+        font-weight: bold;
+        color: #000000;
+        background: linear-gradient(45deg, pink, rgba(247, 115, 115, 0.8), rgba(241, 10, 10, 0.8));
+        
+        text-align: center;
+        border-radius: 30px;
+        
+        margin-top: 5px;
+        padding:10px;
+        border: 0;
+        outline: none;
+        cursor: pointer;
+    } 
+
+    button:hover{
+        color: #ffffff;
+        background: linear-gradient(-45deg, rgb(87, 202, 244), rgba(10, 163, 174, 0.8), rgba(2, 73, 78, 0.8));
+    }
+
+</style>
+<body>
+    <div class="card">
+        <div>
+            <a href="eye_makeup.html"> <button type="back" class="back"> << Back </button> </a>
+        </div>
+
+
+        <div>
+            <a href="nail_care.html"> <button type="next" class="next"> Next >> </button> </a>
+        </div>
+    </div>
+
+    <h1>Lip Products</h1>
+
+    <div class="lip_products">
+
+        <div class="lips">
+            <img src="./shops/lip_products/DIOR LIPSTICK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> DIOR LIPSTICK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/ELF ULTRA GLOSSY TINTED LIP OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ELF ULTRA GLOSSY TINTED LIP OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/FRESH SUGAR LIP TREATMENT PLUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> FRESH SUGAR LIP TREATMENT PLUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/Golden Rose Velvet Matte Lipstick 32.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Golden Rose Velvet Matte Lipstick 32 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/JUICY LASTING TINT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> JUICY LASTING TINT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LANEIGE GLAZE CRAZE TINED LIP SERUM CHOCOLATE FROSTING.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LANEIGE LIP SERUM CHOCOLATE FROSTING </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LANEIGE LIIP GLOWY BALM CHOCOLATE FROSTING.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LANEIGE LIIP GLOWY BALM CHOCOLATE FROSTING </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LANEIGE LIP SLEEPING MASK EX.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LANEIGE LIP SLEEPING MASK EX </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LANEIGE TINTED LIP SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LANEIGE TINTED LIP SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LIP SCRUB HONEY SUGAR.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LIP SCRUB HONEY SUGAR </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LIP SLEEPING MASK PROPOLIS.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LIP SLEEPING MASK PROPOLIS </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LORDE SAY MATTE LIPSTICK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LORDE SAY MATTE LIPSTICK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/MARC JACOBS.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MARC JACOBS </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/MAYBELLINE VIVID MATTE LIQUID.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MAYBELLINE VIVID MATTE LIQUID </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/PERIPERA INK VELVET 26.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> PERIPERA INK VELVET 26 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/PERIPERA INK VELVET 34.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> PERIPERA INK VELVET 34 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/REVLON ULTRA HD NINYL LIP POLISH.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> REVLON ULTRA HD NINYL LIP POLISH </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/SHEGLAM LIPSTICK PINK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> SHEGLAM LIPSTICK PINK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/Shimmer lip glosses.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Shimmer lip glosses </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/THE ORIDINARY LIP SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> THE ORIDINARY LIP SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/TOO FACED CHOCOLATE SOLEIL MELTING BRONZING & SCULPLTING STICK CREAM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> BRONZING & SCULPLTING STICK CREAM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/YSL BOLD HIGH PIGMENT LIPSTICK NUDE ERA.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> YSL BOLD HIGH PIGMENT LIPSTICK NUDE ERA </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/YSL LIPSTICK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> YSL LIPSTICK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/YSL Rouge Pur Couture Lipstick.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> YSL Rouge Pur Couture Lipstick </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+        
+    </div>
+
+    
+       
+</body>

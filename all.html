@@ -1,0 +1,1221 @@
+<style>
+    @keyframes myani{
+        from{
+            transform: scale(1);
+            color: palevioletred;
+        }
+        to{
+            transform: scale(1.3);
+            color: rgb(247, 18, 95);
+        }
+    }
+   
+     
+    body{
+        background: linear-gradient(70deg, rgb(245, 154, 169), rgb(245, 245, 123), rgb(176, 247, 247));
+        background-size: cover;
+    }
+
+    .card{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+
+    h1{
+        font-size: 24px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: rgb(231, 63, 91);
+        font-weight: bold;
+
+        text-shadow: 3px 3px 3px rgb(64, 64, 244);
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        /* background-color:steelblue ; */
+
+        /* margin-top: 20px; */
+        padding: 5px 20px;
+        position: relative;
+    }
+
+
+    h1::before, h1::after{
+        content: '';
+        width: 25px;
+        height: 25px;
+
+        position: absolute;
+    }
+
+
+    h1::before{
+        border-left: 5px solid orangered;
+        border-bottom: 5px solid orangered;
+
+        left: 40%;
+        bottom: 0;
+    }
+
+
+    h1::after{
+        border-right: 5px solid orangered;
+        border-top: 5px solid orangered;
+
+        right: 40%;
+        top: 0;
+    }
+
+    .products{
+        width:100%;
+        
+        flex-wrap: wrap;
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        margin: 30px 20px;
+
+        
+    }
+
+    .eye, .face, .hair, .lips, .nail, .skin{
+        width: 15%;
+        /* height: 25%; */
+
+        background: #ffffff;
+        /* background-color: blue; */
+
+        margin: 16px;
+
+        box-sizing: border-box;
+        /* border: 5px solid rgb(217, 105, 105); */
+        border-radius: 30px;
+
+        /* float:  center; */
+        text-align: center;
+        
+        padding: 8px;
+        box-shadow: 0 10px 15px orangered;
+        transition: all .4s ease;
+
+        
+        
+    }
+
+    .eye:hover, .face:hover, .hair:hover , .lips:hover, .nail:hover, .skin:hover{
+        box-shadow: 0 10px 15px gray, 0 10px 15px rgb(217, 105, 105);
+        border: 5px solid rgb(217, 105, 105);
+        transform: translate(0, 12px);
+    }
+
+    img{
+        width: 70%;
+        height: 200px;
+
+        display: flex;
+        justify-content: center;
+        text-align: center;
+
+        margin: 0 auto;
+        display: block;
+    }
+
+    p{
+        font-size: 12px;
+        font-weight: bold;
+        text-transform: lowercase;
+        text-align: center;
+        color: gray;
+        
+        font-family: 'Times New Roman', Times, serif;
+        
+        margin-bottom: auto;
+        /* padding-top: 5px; */
+
+        
+
+    }
+
+    h3{
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        color: palevioletred;
+        margin: 0;
+        padding: 0;
+
+        animation-name: myani;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+
+        /* transform-origin:bottom; */
+    }
+
+    button{
+        width: 100%;
+
+        font-size: 16px;
+        font-weight: bold;
+        color: #000000;
+        background: linear-gradient(45deg, pink, rgba(247, 115, 115, 0.8), rgba(241, 10, 10, 0.8));
+        
+        text-align: center;
+        border-radius: 30px;
+        
+        margin-top: 5px;
+        padding:10px;
+        border: 0;
+        outline: none;
+        cursor: pointer;
+
+        
+        
+    } 
+
+    button:hover{
+        color: #ffffff;
+        background: linear-gradient(-45deg, rgb(87, 202, 244), rgba(10, 163, 174, 0.8), rgba(2, 73, 78, 0.8));
+
+    }
+
+
+</style>
+<body>
+    <div class="card">
+        <div>
+            <a href="shop.html"> <button type="back" class="back"> << Back </button> </a>
+        </div>
+
+
+        <div>
+            <a href="face_makeup.html"> <button type="next" class="next"> Next >> </button> </a>
+        </div>
+    </div>
+
+    <h1>All Products</h1>
+
+
+    <div class="products">
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Bobbi Brown.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Bobbi Brown </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Chanel.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Chanel </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/CHANNEL EYESHADOW.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANNEL EYESHADOW </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Dior backstage collection.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Dior backstage </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Dior Eye shadow.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Dior Eye shadow </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Dior Eyeliner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Dior Eyeliner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/elf Cream Eyeliner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> elf Cream Eyeliner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/elf Cream Eyeliner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> elf Cream Eyeliner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/ELF EYEBROW POMADES.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ELF EYEBROW POMADES </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Essence Cosmetics Dip Eyeliner Waterproof.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Essence Dip Eyeliner Waterproof </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Eye brush.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Eye brush </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Glitter Eyeliner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Glitter Eyeliner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Grand lose liner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Grand lose liner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/HEAVY META Eyeliner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> HEAVY META Eyeliner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/High On Lash Eyelash Curler with Comfort Grip.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> High On Lash Eyelash Curler </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/HQ AU NATURALE.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> HQ AU NATURALE </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/LAKME Insta Liner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LAKME Insta Liner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Lilly Lashes.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Lilly Lashes </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Long 4 Lashes by Oceanic Eyelash Enhancing Serum.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Oceanic Eyelash Enhancing Serum </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/MAC Stack Mascara.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MAC Stack Mascara </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/Manga Lash Clusters.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Manga Lash Clusters </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/NAKED3 EYESHADOW.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> NAKED3 EYESHADOW </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/NYX Professional Makeup Liquid Crystal Liner BROWN.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Liquid Crystal Liner BROWN </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/NYX Professional Makeup Liquid Crystal Liner Crystal Pink.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Liquid Crystal Liner Crystal Pink </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/NYX Professional Makeup Liquid Crystal Liner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> iquid Crystal Liner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/SHEGLAM MASCARA.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> SHEGLAM MASCARA </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="eye">
+            <img src="./shops/eye_makeup/TONYMOLY Gel Eyeliner.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> TONYMOLY Gel Eyeliner </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+
+        <div class="face">
+            <img src="./shops/face_makeup/CHANEL BRUSHES.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL BRUSHES </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/CHANEL LES BEIGE TINT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL LES BEIGE TINT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/CHANEL LES BEIGES EAU DE TEINT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LES BEIGES EAU DE TEINT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/CHANEL MAKEUP.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL MAKEUP </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/CHARLOTTE TIBURY AIRBRUSH FLAWLESS FOUNDATION.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHARLOTTE FLAWLESS FOUNDATION </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/CHARLOTTE TIBURY.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHARLOTTE TIBURY </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/CHARTOTTE TILBURY MAKEUP.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHARTOTTE TILBURY </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/ELF Foundation.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ELF Foundation </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/ELF HALO GLOW LIQUID FILTER.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ELF HALO GLOW LIQUID FILTER </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/Fit me Foundation.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Fit me Foundation </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/GIORGIO ARMANI FUSION MAKEUP SUNSCREEN.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> GIORGIO ARMANI FUSION MAKEUP SUNSCREEN </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/HAUS LABS TRICLONE SKIN TECH FOUNDATION.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> HAUS LABS TRICLONE SKIN TECH FOUNDATION. </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/HUDABEAUTY POWDER.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> HUDABEAUTY POWDER </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/KIKO MILANO SKIN TONE POWDER FOUNDATION.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> KIKO MILANO SKIN TONE POWDER FOUNDATION </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/KYLIE COSMETICS SKIN TIMT BLURRING ELIXIR FOUNDADTION.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> KYLIE BLURRING ELIXIR FOUNDATION </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/Laura Mercier Translucent Loose Setting Powder.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Laura Mercier Loose Setting Powder </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/MAKEUP SETTING SPRAY HYDRATING.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MAKEUP SETTING SPRAY HYDRATING </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/MARC JACOBS.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MARC JACOBS </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/MAYBELLINE FIT ME FOUNDATION FOND DE TEINT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MAYBELLINE FIT ME FOUNDATION FOND DE TEINT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/NARS.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> NARS </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/NUDIES MATTE.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> NUDIES MATTE </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/NWT WESTMAN ATELIER FACE TRACE CREAM CONTOUR STICK IN TRUFFLE.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> NWT WESTMAN ATELIER FACE TRACE CREAM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="face">
+            <img src="./shops/face_makeup/YSL BEAUTY ALL HOURS HYPER BRUSH.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> YSL BEAUTY ALL HOURS HYPER BRUSH </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+    
+
+        <div class="hair">
+            <img src="./shops/hair_care/ARGAN OIL MOROCCO EXTRA PENETRATING OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MOROCCO EXTRA PENETRATING OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/ESTEELAUDER ADVANCE NIGHT REPAIR.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ESTEELAUDER ADVANCE NIGHT REPAIR </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/HONEY DEEP MOIST HAIR OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> HONEY DEEP MOIST HAIR OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/HONEY MELTY MOIST RICH OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> HONEY MELTY MOIST RICH OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/KERASTASE GLOSS ABSOLU GLAZE DROPS OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> KERASTASE GLOSS ABSOLU GLAZE DROPS OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/KERASTASE PARIS HAIR SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> KERASTASE PARIS HAIR SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL ABSOLUTE REPAIR PROFESSIONAL SHAMPOO.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL REPAIR PROFESSIONAL SHAMPOO </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/Loreal Elvive.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Loreal Elvive </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL INSTANT RECONSTRUCTING SHAMPOO & CONDITIONER.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL SHAMPOO & CONDITIONER </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL PARIS ELVIVE EXTRAORDINARY OIL MIDNIGHT SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL MIDNIGHT SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL PARIS ELVIVE EXTRAORDINARY OIL NOURISHING MASK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL NOURISHING MASK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL PARIS ELVIVE EXTRAORDINARY OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL ELVIVE EXTRAORDINARY OI </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL PARIS ELVIVE EXTRAORDINARY OIL NOURISHING MASK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL OIL NOURISHING MASK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL PARIS ELVIVE EXTRAORDINARY OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL ELVIVE EXTRAORDINARY OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL PARIS ELVIVE RESIST POWER MASK WITH AMINEXIL 680ML.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL ELVIVE RESIST POWER MASK 680ML </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/LOREAL PARIS INFAILLIBLE 3 SECOND SETTING MIST.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LOREAL INFAILLIBLE 3 SECOND MIST </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/OGX BRAZILIAN KERATIN THERAPY MOISTURIZING DAILY SHAMPOO.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> KERATIN THERAPY MOISTURIZING DAILY SHAMPOO </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/OLAPLEX BOBDING OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> OLAPLEX BOBDING OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/ORIBE MAXIMISTA SPRAY.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ORIBE MAXIMISTA SPRAY </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/ORIBE SHAMPOO & CONDITIONER.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ORIBE SHAMPOO & CONDITIONER </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/PANTENE 3 MINUTE MIRACLE CONDITIONER.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> PANTENE 3 MINUTE MIRACLE CONDITIONER </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/SHAMPOO KERASTASE BAIN RESISTANCE EXTENTIONISTE.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> KERASTASE BAIN RESISTANCE EXTENTIONISTE </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/TSUBAKI SHINNING SHAMPOO.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> TSUBAKI SHINNING SHAMPOO </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="hair">
+            <img src="./shops/hair_care/VICTORIA SECRET US HAIR AND BODY MIST.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> VICTORIA SECRET US HAIR AND BODY MIST </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+     
+
+        
+    
+
+    
+
+        <div class="lips">
+            <img src="./shops/lip_products/DIOR LIPSTICK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> DIOR LIPSTICK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/ELF ULTRA GLOSSY TINTED LIP OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ELF ULTRA GLOSSY TINTED LIP OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/FRESH SUGAR LIP TREATMENT PLUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> FRESH SUGAR LIP TREATMENT PLUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/Golden Rose Velvet Matte Lipstick 32.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Golden Rose Velvet Matte Lipstick 32 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/JUICY LASTING TINT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> JUICY LASTING TINT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LANEIGE GLAZE CRAZE TINED LIP SERUM CHOCOLATE FROSTING.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LANEIGE LIP SERUM CHOCOLATE FROSTING </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LANEIGE LIIP GLOWY BALM CHOCOLATE FROSTING.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LANEIGE LIIP GLOWY BALM CHOCOLATE FROSTING </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LANEIGE LIP SLEEPING MASK EX.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LANEIGE LIP SLEEPING MASK EX </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LANEIGE TINTED LIP SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LANEIGE TINTED LIP SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LIP SCRUB HONEY SUGAR.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LIP SCRUB HONEY SUGAR </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LIP SLEEPING MASK PROPOLIS.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LIP SLEEPING MASK PROPOLIS </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/LORDE SAY MATTE LIPSTICK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> LORDE SAY MATTE LIPSTICK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/MARC JACOBS.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MARC JACOBS </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/MAYBELLINE VIVID MATTE LIQUID.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MAYBELLINE VIVID MATTE LIQUID </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/PERIPERA INK VELVET 26.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> PERIPERA INK VELVET 26 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/PERIPERA INK VELVET 34.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> PERIPERA INK VELVET 34 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/REVLON ULTRA HD NINYL LIP POLISH.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> REVLON ULTRA HD NINYL LIP POLISH </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/SHEGLAM LIPSTICK PINK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> SHEGLAM LIPSTICK PINK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/Shimmer lip glosses.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Shimmer lip glosses </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/THE ORIDINARY LIP SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> THE ORIDINARY LIP SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/TOO FACED CHOCOLATE SOLEIL MELTING BRONZING & SCULPLTING STICK CREAM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> BRONZING & SCULPLTING STICK CREAM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/YSL BOLD HIGH PIGMENT LIPSTICK NUDE ERA.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> YSL BOLD HIGH PIGMENT LIPSTICK NUDE ERA </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/YSL LIPSTICK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> YSL LIPSTICK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="lips">
+            <img src="./shops/lip_products/YSL Rouge Pur Couture Lipstick.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> YSL Rouge Pur Couture Lipstick </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+        
+    
+
+
+        <div class="nail">
+            <img src="./shops/nail_care/CHANEL LE VERNIS 525 QUARTZ.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL LE VERNIS 525 QUARTZ </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/CHANEL LE VERNIS 529.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL LE VERNIS 529 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/CHANEL LE VERNIS 531 PERIDOT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL LE VERNIS 531 PERIDOT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/CHANEL LE VERNIS 657 AZURE.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL LE VERNIS 657 AZURE </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/CHANEL LE VERNIS 675 TROUBLANTE.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL LE VERNIS 675 TROUBLANTE </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/CHANEL LE VERNIS.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL LE VERNIS </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/CHANNEL LE GEL COAT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANNEL LE GEL COAT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/CHANNEL NAIL COLOUR 18 ROUGE NOIR.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANNEL NAIL COLOUR 18 ROUGE NOIR </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/Cuticle Oil.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Cuticle Oil </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/DIOR JUNON 494.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> DIOR JUNON 494 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/DIOR NUIT 970.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> DIOR NUIT 970 </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/ESSIE NAIL LACQUER.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> ESSIE NAIL LACQUER </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/Essie.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Essie </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/GITTI NOURISHING NAIL OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> GITTI NOURISHING NAIL OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/HERMES.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> HERMES </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/Nail Coutre.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Nail Coutre </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/Nourishing Nail Oil.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Nourishing Nail Oil </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/OPI INFINITE SHINE.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> OPI INFINITE SHINE </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/PRO SPA HAND CUTICLE OIL.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> PRO SPA HAND CUTICLE OIL </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/REVLON ULTRA HD SNAP.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> REVLON ULTRA HD SNAP </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/SALLY HANSEN COLOR THERAPY NAIL POLISH.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> SALLY HANSEN COLOR THERAPY NAIL POLISH </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="nail">
+            <img src="./shops/nail_care/SALLY HANSEN DOUBLE DUTY BASE & TOP COAT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> SALLY DOUBLE DUTY BASE & TOP COAT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+               
+    
+
+    
+
+        <div class="skin">
+            <img src="./shops/skincare/BAKUCHIOL SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> BAKUCHIOL SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/BodyLovin Marshmallow Melt Body Lotion.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> BodyLovin Marshmallow Melt Body Lotion </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/BROOKLYN BOTANY ARABICA COFFEE SCRUB.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> BROOKLYN BOTANY ARABICA COFFEE SCRUB </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/BROOKLYN BOTANY BROWN SUGAR SCRUB.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> BROOKLYN BOTANY BROWN SUGAR SCRUB </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/BROOKLYN BOTANY MATCHA GREEN TEA SCRUB.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> BROOKLYN BOTANY MATCHA GREEN TEA SCRUB </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/CHANEL MOISTURIZING BODY LOTION.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> CHANEL MOISTURIZING BODY LOTION </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/COCONUT BODY YOGURT.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> COCONUT BODY YOGURT </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/EQQUAL BERRY GREEN AID ALOE PDRN Calming Serum.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> EQQUAL BERRY GREEN AID ALOE Calming Serum </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/EQQUAL BERRY NAD PEPTIDE BOOSTING SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> EQQUAL BERRY NAD PEPTIDE BOOSTING SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/EQQUAL BERRY VITAMIN illuminating.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> EQQUAL BERRY VITAMIN illuminating </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/EQUAL BERRY Deep Cera  BAKUCHIIOL Plumping Serum.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> EQUAL BERRY Deep Cera Plumping Serum </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/Healthy Bright Daily Brightening Body Lotion.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Healthy Bright Daily Brightening Body Lotion </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/Johnsons Baby Lotions 16.9 Ounce Pump.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Johnsons Baby Lotions 16.9 Ounce Pump </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/Lavender Body Scrub.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Lavender Body Scrub </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/MEDICUBE COLLAGEN NIGHT WRAPPING MASK.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MEDICUBE COLLAGEN NIGHT WRAPPING MASK </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/MEDICUBE TXA NIACINAAMIDE 15 SERUM.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> MEDICUBE TXA NIACINAAMIDE 15 SERUM </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/Neutrogena Hrdro Boost gel-cream - Extra Dry Skin.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Neutrogena Hrdro Boost gel-cream </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/OZONE DEEP HYDRATING BODY LOTION.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> OZONE DEEP HYDRATING BODY LOTION </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/Sunday Rain Rose Body Scrub.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Sunday Rain Rose Body Scrub </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/Torriden Dive in  Soothing Cream.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Torriden Dive in  Soothing Cream </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/Vaseline advanced repair.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Vaseline advanced repair </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+
+        <div class="skin">
+            <img src="./shops/skincare/Vaseline Pink Gluta-hya Dewy Radiance Lotion Healthy Bright Serum Brust.jpg">
+            <h3> <i> $100 </i></h3>
+            <p> <i> Vaseline Pink Gluta-hya Dewy Radiance Lotion </i> </p>    
+            <button type="button"> Add to Card </button>
+        </div>
+        
+    </div>
+
+    
+       
+</body>

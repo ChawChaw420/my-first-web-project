@@ -1,0 +1,98 @@
+<link rel="stylesheet"  href="contact Us.css">
+<body>
+  <div class="navbar">
+    <img src="logo1.png" id="logo">
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="review.html">Review</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <center>
+    <h1>User Information</h1>
+
+    <table class="a1">
+      <tr>
+        <td>First Name:</td>
+        <td><input type="text" placeholder="First Name" class="a1"></td>
+      </tr>
+      <tr>
+        <td>Last Name:</td>
+        <td><input type="text" placeholder="Last Name" class="a1"></td>
+      </tr>
+      <tr>
+        <td>Address:</td>
+        <td><input type="text" placeholder="Address" class="a1"></td>
+      </tr>
+      <tr>
+        <td>Email:</td>
+        <td><input type="email" placeholder="Email" class="a1"></td>
+      </tr>
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" placeholder="Password" class="a1"></td>
+      </tr>
+      <tr>
+        <td>Confirm Password:</td>
+        <td><input type="password" placeholder="Confirm Password" class="a1"></td>
+      </tr>
+      <tr>
+        <td>Quantity:</td>
+        <td><input type="number" placeholder="Quantity" class="a1" id="quantity"></td>
+      </tr>
+      <tr>
+        <td>Total:</td>
+        <td><span id="total">0</span></td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <input type="button" value="Order Now" id="orderButton">
+          <input type="button" value="Cancel" id="cancelButton">
+        </td>
+      </tr>
+    </table>
+
+    <div class="a1">
+      <img src="bb1.jpg" class="photo">
+    </div>
+  </center>
+</body>
+<script>
+  // Get a reference to the quantity input and total span
+  const quantityInput = document.getElementById('quantity');
+  const totalSpan = document.getElementById('total');
+
+  // Add an event listener to listen for changes in the quantity input
+  quantityInput.addEventListener('input', () => {
+    // Get the quantity entered by the user
+    const quantity = parseInt(quantityInput.value, 10);
+
+    // Calculate the total cost
+    const itemCost = 20; // $20 per item
+    const total = quantity * itemCost;
+
+    // Update the total displayed in the span
+    totalSpan.textContent = total;
+  });
+
+  // Get references to the order and cancel buttons
+  const orderButton = document.getElementById('orderButton');
+  const cancelButton = document.getElementById('cancelButton');
+
+  // Add event listeners for the order and cancel buttons
+  orderButton.addEventListener('click', () => {
+    alert('Your order was confirmed.');
+  });
+
+  cancelButton.addEventListener('click', () => {
+    // Clear the form by resetting all input fields
+    const form = document.querySelector('form');
+    form.reset();
+
+    // Reset the total to 0
+    totalSpan.textContent = '0';
+  });
+</script>
